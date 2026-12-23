@@ -142,7 +142,7 @@ On a correctly configured supported system, `torch.cuda.is_available()` should p
 Place `voice.wav` next to the Python server file, activate `.venv`, and run:
 
 ```powershell
-python amd_tts_server.py
+python amd_tts_ui.py
 ```
 
 The web interface is expected at:
