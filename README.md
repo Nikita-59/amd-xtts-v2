@@ -2,6 +2,9 @@
 
 This project runs Coqui XTTS v2 behind an `aiohttp` web server and uses an AMD GPU through the Windows ROCm/PyTorch packages.
 
+<img width="1623" height="963" alt="Screenshot 2026-12-23 at 23-54-07 AMD TTS Studio" src="https://github.com/user-attachments/assets/7e42cbb2-a8a7-4da7-95aa-d7cc4b93504d" />
+
+
 ## 1. Tested package layout
 
 The dependency files in this folder are split deliberately:
