@@ -2,6 +2,8 @@
 
 Проект запускает Coqui XTTS v2 через веб-сервер `aiohttp` и использует видеокарту AMD через Windows-пакеты ROCm/PyTorch.
 
+<img width="1623" height="963" alt="Screenshot 2026-12-23 at 23-54-07 AMD TTS Studio" src="https://github.com/user-attachments/assets/6935455f-2499-4461-9193-d97bbb16b3f1" />
+
 ## 1. Как разделены зависимости
 
 Файлы зависимостей намеренно разделены:
