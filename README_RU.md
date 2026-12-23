@@ -141,7 +141,7 @@ python -c "import torch, torchaudio, soundfile; print('torch:', torch.__version_
 Положите `voice.wav` рядом с Python-файлом сервера, активируйте `.venv` и выполните:
 
 ```powershell
-python amd_tts_server.py
+python amd_tts_ui.py
 ```
 
 Веб-интерфейс должен открываться по адресу:
