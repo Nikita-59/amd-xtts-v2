@@ -130,7 +130,7 @@ for pkg in ("torch", "torchaudio"):
         pass
 
 a = Analysis(
-    ["amd_tts_server.py"],
+    ["amd_tts_ui.py"],
     pathex=[],
     binaries=binaries,
     datas=datas,
